@@ -1,0 +1,400 @@
+{
+  "Omelette": {
+    "ingredients": [
+      "eggs",
+      "butter",
+      "salt"
+    ],
+    "time": "10 minutes",
+    "image": "omelette.jpg"
+  },
+  "Cheese Omelette": {
+    "ingredients": [
+      "eggs",
+      "cheese",
+      "butter",
+      "salt"
+    ],
+    "time": "12 minutes",
+    "image": "cheese_omelette.jpg"
+  },
+  "Pancakes": {
+    "ingredients": [
+      "flour",
+      "milk",
+      "eggs",
+      "sugar"
+    ],
+    "time": "20 minutes",
+    "image": "pancakes.jpg"
+  },
+  "Grilled Cheese Sandwich": {
+    "ingredients": [
+      "bread",
+      "cheese",
+      "butter"
+    ],
+    "time": "10 minutes",
+    "image": "grilled_cheese_sandwich.jpg"
+  },
+  "Veggie Sandwich": {
+    "ingredients": [
+      "bread",
+      "cheese",
+      "tomato",
+      "cucumber",
+      "lettuce",
+      "butter"
+    ],
+    "time": "15 minutes",
+    "image": "veggie_sandwich.jpg"
+  },
+  "Chicken Sandwich": {
+    "ingredients": [
+      "bread",
+      "chicken",
+      "mayonnaise",
+      "lettuce"
+    ],
+    "time": "18 minutes",
+    "image": "chicken_sandwich.jpg"
+  },
+  "Beef Burger": {
+    "ingredients": [
+      "burger bun",
+      "beef",
+      "cheese",
+      "tomato",
+      "lettuce",
+      "mayonnaise"
+    ],
+    "time": "25 minutes",
+    "image": "beef_burger.jpg"
+  },
+  "Chicken Burger": {
+    "ingredients": [
+      "burger bun",
+      "chicken",
+      "cheese",
+      "lettuce",
+      "tomato sauce"
+    ],
+    "time": "25 minutes",
+    "image": "chicken_burger.jpg"
+  },
+  "Garlic Bread": {
+    "ingredients": [
+      "bread",
+      "butter",
+      "garlic powder",
+      "salt"
+    ],
+    "time": "15 minutes",
+    "image": "garlic_bread.jpg"
+  },
+  "Tomato Soup": {
+    "ingredients": [
+      "tomato",
+      "onion",
+      "garlic powder",
+      "salt",
+      "pepper",
+      "cream"
+    ],
+    "time": "30 minutes",
+    "image": "tomato_soup.jpg"
+  },
+  "Vegetable Soup": {
+    "ingredients": [
+      "carrot",
+      "potato",
+      "onion",
+      "cabbage",
+      "salt",
+      "pepper"
+    ],
+    "time": "35 minutes",
+    "image": "vegetable_soup.jpg"
+  },
+  "Fruit Salad": {
+    "ingredients": [
+      "apple",
+      "banana",
+      "orange",
+      "mango",
+      "strawberry",
+      "pineapple"
+    ],
+    "time": "15 minutes",
+    "image": "fruit_salad.jpg"
+  },
+  "Mango Smoothie": {
+    "ingredients": [
+      "mango",
+      "milk",
+      "sugar",
+      "yogurt"
+    ],
+    "time": "10 minutes",
+    "image": "mango_smoothie.jpg"
+  },
+  "Creamy Pasta": {
+    "ingredients": [
+      "pasta",
+      "cream",
+      "cheese",
+      "butter",
+      "salt",
+      "pepper"
+    ],
+    "time": "25 minutes",
+    "image": "creamy_pasta.jpg"
+  },
+  "Spaghetti": {
+    "ingredients": [
+      "pasta",
+      "tomato sauce",
+      "salt",
+      "pepper",
+      "oil"
+    ],
+    "time": "30 minutes",
+    "image": "spaghetti.jpg"
+  },
+  "Chicken Pasta": {
+    "ingredients": [
+      "pasta",
+      "chicken",
+      "cream",
+      "cheese",
+      "garlic powder",
+      "salt"
+    ],
+    "time": "30 minutes",
+    "image": "chicken_pasta.jpg"
+  },
+  "Shrimp Pasta": {
+    "ingredients": [
+      "pasta",
+      "shrimp",
+      "cream",
+      "garlic powder",
+      "butter",
+      "salt"
+    ],
+    "time": "30 minutes",
+    "image": "shrimp_pasta.jpg"
+  },
+  "Fried Rice": {
+    "ingredients": [
+      "rice",
+      "eggs",
+      "carrot",
+      "peas",
+      "soy sauce",
+      "salt"
+    ],
+    "time": "25 minutes",
+    "image": "fried_rice.jpg"
+  },
+  "Shrimp Fried Rice": {
+    "ingredients": [
+      "rice",
+      "shrimp",
+      "eggs",
+      "peas",
+      "soy sauce",
+      "salt"
+    ],
+    "time": "25 minutes",
+    "image": "shrimp_fried_rice.jpg"
+  },
+  "Vegetable Stir Fry": {
+    "ingredients": [
+      "carrot",
+      "broccoli",
+      "capsicum",
+      "soy sauce",
+      "garlic powder",
+      "oil"
+    ],
+    "time": "20 minutes",
+    "image": "vegetable_stir_fry.jpg"
+  },
+  "Chicken Stir Fry": {
+    "ingredients": [
+      "chicken",
+      "capsicum",
+      "onion",
+      "soy sauce",
+      "garlic powder",
+      "oil"
+    ],
+    "time": "25 minutes",
+    "image": "chicken_stir_fry.jpg"
+  },
+  "Chicken Curry": {
+    "ingredients": [
+      "chicken",
+      "onion",
+      "tomato",
+      "garlic powder",
+      "chili powder",
+      "turmeric",
+      "salt",
+      "oil"
+    ],
+    "time": "40 minutes",
+    "image": "chicken_curry.jpg"
+  },
+  "Butter Chicken": {
+    "ingredients": [
+      "chicken",
+      "butter",
+      "cream",
+      "tomato sauce",
+      "garlic powder",
+      "chili powder",
+      "salt"
+    ],
+    "time": "45 minutes",
+    "image": "butter_chicken.jpg"
+  },
+  "Beef Steak": {
+    "ingredients": [
+      "beef",
+      "salt",
+      "pepper",
+      "butter"
+    ],
+    "time": "35 minutes",
+    "image": "beef_steak.jpg"
+  },
+  "Beef Tacos": {
+    "ingredients": [
+      "tortilla",
+      "beef",
+      "lettuce",
+      "cheese",
+      "tomato",
+      "chili sauce"
+    ],
+    "time": "30 minutes",
+    "image": "beef_tacos.jpg"
+  },
+  "Fish Tacos": {
+    "ingredients": [
+      "tortilla",
+      "fish",
+      "lettuce",
+      "tomato",
+      "mayonnaise",
+      "chili sauce"
+    ],
+    "time": "30 minutes",
+    "image": "fish_tacos.jpg"
+  },
+  "Fish Curry": {
+    "ingredients": [
+      "fish",
+      "onion",
+      "tomato",
+      "garlic powder",
+      "chili powder",
+      "turmeric",
+      "salt",
+      "oil"
+    ],
+    "time": "35 minutes",
+    "image": "fish_curry.jpg"
+  },
+  "Chicken Wrap": {
+    "ingredients": [
+      "tortilla",
+      "chicken",
+      "lettuce",
+      "tomato",
+      "mayonnaise"
+    ],
+    "time": "20 minutes",
+    "image": "chicken_wrap.jpg"
+  },
+  "Chicken Salad": {
+    "ingredients": [
+      "chicken",
+      "lettuce",
+      "cucumber",
+      "tomato",
+      "mayonnaise"
+    ],
+    "time": "20 minutes",
+    "image": "chicken_salad.jpg"
+  },
+  "Tuna Sandwich": {
+    "ingredients": [
+      "bread",
+      "tuna",
+      "mayonnaise",
+      "lettuce"
+    ],
+    "time": "15 minutes",
+    "image": "tuna_sandwich.jpg"
+  },
+  "Veggie Pizza Toast": {
+    "ingredients": [
+      "bread",
+      "tomato sauce",
+      "cheese",
+      "capsicum",
+      "onion"
+    ],
+    "time": "15 minutes",
+    "image": "veggie_pizza_toast.jpg"
+  },
+  "Spicy Chicken": {
+    "ingredients": [
+      "chicken",
+      "chili sauce",
+      "garlic powder",
+      "salt",
+      "oil"
+    ],
+    "time": "30 minutes",
+    "image": "spicy_chicken.jpg"
+  },
+  "Turkey Pasta": {
+    "ingredients": [
+      "spinach",
+      "milk",
+      "butter",
+      "cheese",
+      "turkey",
+      "mayonnaise",
+      "mustard",
+      "salt",
+      "pepper",
+      "garlic powder",
+      "chili powder"
+    ],
+    "time": "Unknown",
+    "image": "turkey_pasta.jpg"
+  },
+  "strawberry smoothie": {
+    "ingredients": [
+      "strawberry",
+      "milk",
+      "yogurt",
+      "sugar"
+    ],
+    "time": "Unknown",
+    "image": "strawberry_smoothie.jpg"
+  },
+  "biryani": {
+    "ingredients": [
+      "onion",
+      "tomato",
+      "chicken"
+    ],
+    "time": "30 minutes"
+  }
+}

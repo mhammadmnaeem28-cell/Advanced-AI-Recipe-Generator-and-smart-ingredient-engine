@@ -1,0 +1,3 @@
+Recipe photos were downloaded from Wikimedia Commons for this educational project.
+Each image keeps its original license (CC BY-SA, CC BY, public domain, etc.).
+See https://commons.wikimedia.org/ for author and license per file name in download_recipe_images.py.
